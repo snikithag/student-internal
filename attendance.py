@@ -1,0 +1,1 @@
+print("Attendance for roll number 161 is 77%")
