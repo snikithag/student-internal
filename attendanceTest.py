@@ -1,0 +1,1 @@
+print("Attendance should be above 75 to be eligible to write a test.")
